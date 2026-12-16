@@ -36,4 +36,7 @@ yarn-error.log*
 next-env.d.ts
 
 # cursor
-.cursor/rules/private
+.cursor/rules/privatenode_modules/
+*.bak
+*.log
+__pycache__/
