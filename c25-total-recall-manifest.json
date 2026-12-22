@@ -1,0 +1,25 @@
+{
+  "repo": "FacePrintPay/morphic-ai-answer-engine-generative-ui",
+  "stack": [
+    ".tsx(109)",
+    ".ts(47)",
+    ".json(10)",
+    ".svg(10)"
+  ],
+  "what_it_does": "An AI-powered search engine with a generative UI.",
+  "file_count": 210,
+  "gh_pages_url": "https://faceprintpay.github.io/morphic-ai-answer-engine-generative-ui/",
+  "total_recall_matches": [
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/morphic-ai-answer-engine-generative-ui/CLAUDE.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/morphic-ai-answer-engine-generative-ui/CODE_OF_CONDUCT.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/morphic-ai-answer-engine-generative-ui/CONTRIBUTING.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/morphic-ai-answer-engine-generative-ui/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/constellation25/repos/morphic-ai-answer-engine-generative-ui/docs/CONFIGURATION.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/morphic-ai-answer-engine-generative-ui/CLAUDE.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/morphic-ai-answer-engine-generative-ui/CODE_OF_CONDUCT.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/morphic-ai-answer-engine-generative-ui/CONTRIBUTING.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/morphic-ai-answer-engine-generative-ui/README.md",
+    "recovered://ALL-FILES/termux_home/c25_aios/modules/morphic-ai-answer-engine-generative-ui/docs/CONFIGURATION.md"
+  ],
+  "synced_at": "2026-12-21T21:24:24.114960"
+}
